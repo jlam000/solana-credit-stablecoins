@@ -1,0 +1,74 @@
+[
+  {
+    "id": "2",
+    "symbol": "USDC",
+    "name": "USD Coin",
+    "cur_solana_usd": 6056479534.811341
+  },
+  {
+    "id": "1",
+    "symbol": "USDT",
+    "name": "Tether",
+    "cur_solana_usd": 1957963491.6740983
+  },
+  {
+    "id": "347",
+    "symbol": "USDGO",
+    "name": "USDGO",
+    "cur_solana_usd": 1212541169.3549876
+  },
+  {
+    "id": "120",
+    "symbol": "PYUSD",
+    "name": "PayPal USD",
+    "cur_solana_usd": 687855741.8074857
+  },
+  {
+    "id": "430",
+    "symbol": "SOFID",
+    "name": "SoFiUSD",
+    "cur_solana_usd": 614350090.3983637
+  },
+  {
+    "id": "262",
+    "symbol": "USD1",
+    "name": "World Liberty Financial USD",
+    "cur_solana_usd": 483887105.1749098
+  },
+  {
+    "id": "286",
+    "symbol": "USDG",
+    "name": "Global Dollar",
+    "cur_solana_usd": 296279384.0349272
+  },
+  {
+    "id": "146",
+    "symbol": "USDe",
+    "name": "Ethena USDe",
+    "cur_solana_usd": 268047204.44529036
+  },
+  {
+    "id": "443",
+    "symbol": "OUSD",
+    "name": "Open USD",
+    "cur_solana_usd": 221430390.60789725
+  },
+  {
+    "id": "310",
+    "symbol": "USX",
+    "name": "Solstice USX",
+    "cur_solana_usd": 185101104.7386313
+  },
+  {
+    "id": "316",
+    "symbol": "CASH",
+    "name": "CASH",
+    "cur_solana_usd": 138869408.15071934
+  },
+  {
+    "id": "213",
+    "symbol": "M",
+    "name": "M by M0",
+    "cur_solana_usd": 126882922.28656101
+  }
+]

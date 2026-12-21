@@ -1,0 +1,298 @@
+[
+  {
+    "pool": "d783c8df-e2ed-44b4-8317-161ccc1b5f06",
+    "project": "jupiter-lend",
+    "symbol": "USDC",
+    "poolMeta": "Earn",
+    "tvlUsd": 398431734,
+    "n_days": 281
+  },
+  {
+    "pool": "1183ffb5-0049-5e11-859c-c1bf2788214c",
+    "project": "jupiter-lend",
+    "symbol": "PYUSD",
+    "poolMeta": "Earn (Sentora Market)",
+    "tvlUsd": 252586659,
+    "n_days": 83
+  },
+  {
+    "pool": "f3d99b7b-1691-48b6-b3b0-87838e231a51",
+    "project": "kamino-lend",
+    "symbol": "ONYC",
+    "poolMeta": "OnRe Market",
+    "tvlUsd": 142055139,
+    "n_days": 204
+  },
+  {
+    "pool": "36f636df-3783-5b1b-b1c9-493e72cc51f4",
+    "project": "kamino-lend",
+    "symbol": "PYUSD",
+    "poolMeta": "Sentora PYUSD",
+    "tvlUsd": 102595581,
+    "n_days": 67
+  },
+  {
+    "pool": "cf41a15b-eb6a-46de-bc2b-cf4d0a58569c",
+    "project": "jupiter-lend",
+    "symbol": "JLP",
+    "poolMeta": "JLP/USDC",
+    "tvlUsd": 83533266,
+    "n_days": 281
+  },
+  {
+    "pool": "1accaa9f-f4fa-4063-9502-1733ed8e4832",
+    "project": "kamino-lend",
+    "symbol": "DSOL",
+    "poolMeta": "SOL/BTC Market",
+    "tvlUsd": 77803254,
+    "n_days": 608
+  },
+  {
+    "pool": "1eba52a9-e5d4-43d0-9758-31628204eba3",
+    "project": "kamino-lend",
+    "symbol": "PRIME",
+    "poolMeta": "Figure Market",
+    "tvlUsd": 74386166,
+    "n_days": 204
+  },
+  {
+    "pool": "65be9bac-dea7-5d51-a834-e3ae988c6f0e",
+    "project": "kamino-lend",
+    "symbol": "WYLDS",
+    "poolMeta": "wYLDS Allocator",
+    "tvlUsd": 63136862,
+    "n_days": 67
+  },
+  {
+    "pool": "1da10c92-fd2e-4506-a4d1-8c8fa22ff744",
+    "project": "kamino-lend",
+    "symbol": "JITOSOL",
+    "poolMeta": "SOL/BTC Market",
+    "tvlUsd": 61426182,
+    "n_days": 1130
+  },
+  {
+    "pool": "78b91d8b-0834-5d71-93aa-465b9571fa3f",
+    "project": "kamino-lend",
+    "symbol": "AUTO",
+    "poolMeta": "AUTO Market",
+    "tvlUsd": 56502023,
+    "n_days": 146
+  },
+  {
+    "pool": "86d5dc3c-682f-4227-b1c9-7e51c6e60cda",
+    "project": "jupiter-lend",
+    "symbol": "WSOL",
+    "poolMeta": "WSOL/USDC",
+    "tvlUsd": 56171257,
+    "n_days": 281
+  },
+  {
+    "pool": "93868d9b-649f-5d7e-b4f9-eb73e10099cf",
+    "project": "jupiter-lend",
+    "symbol": "USDGO",
+    "poolMeta": "USDGO/USDC",
+    "tvlUsd": 50039886,
+    "n_days": 36
+  },
+  {
+    "pool": "81daf5e0-9739-525e-bcff-ea28be6aa5a3",
+    "project": "jupiter-lend",
+    "symbol": "USDGO",
+    "poolMeta": "Earn",
+    "tvlUsd": 48408983,
+    "n_days": 40
+  },
+  {
+    "pool": "c71103c1-773a-4cee-a813-3177fa7770de",
+    "project": "kamino-lend",
+    "symbol": "SYRUPUSDC",
+    "poolMeta": "Maple Market",
+    "tvlUsd": 38467973,
+    "n_days": 204
+  },
+  {
+    "pool": "0dbb5021-00c7-40e2-9e2b-a757f4305ebf",
+    "project": "jupiter-lend",
+    "symbol": "JUPUSD",
+    "poolMeta": "Earn",
+    "tvlUsd": 34384635,
+    "n_days": 281
+  },
+  {
+    "pool": "a7bc7803-51ac-4942-9dfc-a1702b7a3fdf",
+    "project": "kamino-lend",
+    "symbol": "DFDVSOL",
+    "poolMeta": "SOL/BTC Market",
+    "tvlUsd": 33241220,
+    "n_days": 568
+  },
+  {
+    "pool": "6d681636-0c6d-5ad3-b05f-46117f1f02ae",
+    "project": "kamino-lend",
+    "symbol": "USDC",
+    "poolMeta": "Kamino Institutional Commodity Yield",
+    "tvlUsd": 28218322,
+    "n_days": 67
+  },
+  {
+    "pool": "ec8af777-6c9e-440a-9a3d-355f556baa04",
+    "project": "kamino-lend",
+    "symbol": "CBBTC",
+    "poolMeta": "SOL/BTC Market",
+    "tvlUsd": 28077038,
+    "n_days": 775
+  },
+  {
+    "pool": "78c0fa88-9629-4570-bb48-46bbc82af472",
+    "project": "kamino-lend",
+    "symbol": "JLP",
+    "poolMeta": "JLP Market",
+    "tvlUsd": 26614876,
+    "n_days": 204
+  },
+  {
+    "pool": "c7abb8f0-d403-5d37-9b50-708cd580ddfb",
+    "project": "kamino-lend",
+    "symbol": "PST",
+    "poolMeta": "Sentora Huma PST Market",
+    "tvlUsd": 26063253,
+    "n_days": 56
+  },
+  {
+    "pool": "c21ad4e2-bec0-5aed-9588-fc3be164d7f8",
+    "project": "kamino-lend",
+    "symbol": "USDG",
+    "poolMeta": "Steakhouse USDG High Yield",
+    "tvlUsd": 25499822,
+    "n_days": 67
+  },
+  {
+    "pool": "7b27438b-1aa6-43f4-90c0-5a0d975045cd",
+    "project": "jupiter-lend",
+    "symbol": "JUPSOL",
+    "poolMeta": "JupSOL/USDC",
+    "tvlUsd": 23269113,
+    "n_days": 281
+  },
+  {
+    "pool": "fb68b7f8-6140-4fff-8656-47a50accce2b",
+    "project": "jupiter-lend",
+    "symbol": "DFDVSOL",
+    "poolMeta": "dfdvSOL/USDC",
+    "tvlUsd": 22169738,
+    "n_days": 227
+  },
+  {
+    "pool": "a6996006-f52c-472e-9683-87c107e4a40a",
+    "project": "kamino-lend",
+    "symbol": "ASOL",
+    "poolMeta": "Offchain Collateral Market",
+    "tvlUsd": 21787362,
+    "n_days": 204
+  },
+  {
+    "pool": "e705187b-da56-463d-a429-4e17bfb7e0d4",
+    "project": "kamino-lend",
+    "symbol": "JUPSOL",
+    "poolMeta": "SOL/BTC Market",
+    "tvlUsd": 19840459,
+    "n_days": 937
+  },
+  {
+    "pool": "19721758-74e1-4a0c-acf8-6903257b80e5",
+    "project": "jupiter-lend",
+    "symbol": "WSOL",
+    "poolMeta": "Earn",
+    "tvlUsd": 19031201,
+    "n_days": 281
+  },
+  {
+    "pool": "525b2dab-ea6a-4cbc-a07f-84ce561d1f83",
+    "project": "kamino-lend",
+    "symbol": "SOL",
+    "poolMeta": "SOL/BTC Market",
+    "tvlUsd": 18954142,
+    "n_days": 1130
+  },
+  {
+    "pool": "8c4bbc10-5763-5d5b-8450-05ddd24b1c33",
+    "project": "kamino-lend",
+    "symbol": "USDC",
+    "poolMeta": "RockawayX RWA USDC",
+    "tvlUsd": 18578914,
+    "n_days": 67
+  },
+  {
+    "pool": "3ede2f4c-7fc8-5e56-9b0e-f5cd6fa8fb22",
+    "project": "jupiter-lend",
+    "symbol": "USDE",
+    "poolMeta": "USDe/PYUSD (Sentora Market)",
+    "tvlUsd": 16464175,
+    "n_days": 78
+  },
+  {
+    "pool": "a2fbc7ec-22c2-43fe-aa42-49f854aa940d",
+    "project": "jupiter-lend",
+    "symbol": "USDT",
+    "poolMeta": "Earn",
+    "tvlUsd": 15658620,
+    "n_days": 281
+  },
+  {
+    "pool": "6718d7e4-9da6-50dd-84c7-e39ab1237d40",
+    "project": "kamino-lend",
+    "symbol": "NOPAL",
+    "poolMeta": "Plume Vaults Market",
+    "tvlUsd": 14903392,
+    "n_days": 109
+  },
+  {
+    "pool": "867aff4c-33fc-4591-940a-019549d5a8af",
+    "project": "save",
+    "symbol": "MSOL",
+    "poolMeta": "Main Pool",
+    "tvlUsd": 14268887,
+    "n_days": 1666
+  },
+  {
+    "pool": "0ba9f678-063d-57ec-8afd-bb9a36e55657",
+    "project": "kamino-lend",
+    "symbol": "USDC",
+    "poolMeta": "Plume x Re7 USDC",
+    "tvlUsd": 13232998,
+    "n_days": 67
+  },
+  {
+    "pool": "23676f13-f8c7-4865-ae69-e757395828ee",
+    "project": "kamino-lend",
+    "symbol": "MSOL",
+    "poolMeta": "SOL/BTC Market",
+    "tvlUsd": 12780794,
+    "n_days": 1130
+  },
+  {
+    "pool": "d2141a59-c199-4be7-8d4b-c8223954836b",
+    "project": "kamino-lend",
+    "symbol": "USDC",
+    "poolMeta": "SOL/BTC Market",
+    "tvlUsd": 5304715,
+    "n_days": 1130
+  },
+  {
+    "pool": "1170b465-309b-4026-b10d-abdf7b1ac369",
+    "project": "save",
+    "symbol": "SOL",
+    "poolMeta": "Main Pool",
+    "tvlUsd": 5288807,
+    "n_days": 1668
+  },
+  {
+    "pool": "dde4c16c-504d-470b-9404-006287ce0906",
+    "project": "save",
+    "symbol": "USDC",
+    "poolMeta": "Main Pool",
+    "tvlUsd": 4345273,
+    "n_days": 1666
+  }
+]

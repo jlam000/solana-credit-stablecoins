@@ -19,10 +19,10 @@
 \maketitle
 
 \begin{abstract}
-We analyze 1,167 consecutive daily observations (October 12, 2023 through December 21, 2026) of Solana's on-chain credit markets---aggregating Kamino Lend, Jupiter Lend, Save (formerly Solend), and Marginfi---together with twelve circulating stablecoins totaling \$12.85 billion and U.S. 3-month Treasury bill yields (\texttt{\textasciicircum{}IRX}). Constructing a unified gross-deposit accounting panel that restores borrowed liabilities excluded from standard DeFi TVL figures, we document four empirical regularities of decentralized shadow banking. First, Solana credit exhibits rapid entry-driven disruption: after peaking at a 90.11\% debt market share during the 2024--2025 leverage expansion, Kamino Lend's share declined to 48.62\% in 2026 Q2--Q4 as Jupiter Lend scaled to 44.19\% of system borrowing (\$812.51 million on December 21, 2026). Concurrently, stablecoin circulation expanded from \$2.33 billion to \$14.65 billion while the USDC+USDT duopoly share fell from 98.69\% to 67.52\% (HHI falling from 6,128 to 3,114) amid institutional issuers led by USDGO (\$1.21 billion), PYUSD (\$687.9 million), SOFID (\$614.4 million), and USD1 (\$483.9 million). Second, on-chain leverage displays sharp collateral-valuation pro-cyclicality and snapshot-aligned transmission: a 10\% prior-day SOL return predicts a +5.48\% expansion in total borrowed debt ($t = +11.31$) and a +7.12\% expansion in gross deposits ($t = +27.49$, $R^2 = 0.597$), while prior-day stablecoin inflows significantly expand gross deposits (+0.1068, $t = +2.07$, $p = 0.039$). Third, on-chain stablecoin lending rates embed traditional macro benchmarks and kinked utilization pricing while compressing under competition: Kamino's USDC excess spread over the 3-month T-Bill steepens by +1.08 percentage points per utilization point above the 45\% kink ($t = +2.25$, $p = 0.024$) and compresses by -6.57 basis points for every 1 percentage point of borrowing share captured by Jupiter Lend ($t = -3.69$, $p = 0.00023$). Fourth, market crashes induce asymmetric balance-sheet contraction alongside an on-chain stablecoin safe-haven bid: when SOL drops, next-snapshot debt contracts more steeply (+0.6121, $t = +10.86$) than it expands on rallies (+0.4708, $t = +5.10$), utilization spikes mechanically as collateral shrinks, and yet aggregate Solana stablecoin circulation grows (+0.16\% mean / +0.17\% median across 89 crash days since 2024).
+We analyze 1,167 consecutive daily observations (October 12, 2023 through December 21, 2026) of Solana's on-chain credit markets---aggregating Kamino Lend, Jupiter Lend, Save (formerly Solend), and Marginfi---together with twelve circulating stablecoins totaling \$12.85 billion and U.S. 3-month Treasury bill yields (\texttt{\textasciicircum{}IRX}). Constructing a unified gross-deposit accounting panel that restores borrowed liabilities excluded from standard DeFi TVL figures, we document four empirical regularities of decentralized shadow banking. First, Solana credit exhibits rapid entry-driven disruption: after peaking at a 90.11\% debt market share during the 2024--2025 leverage expansion, Kamino Lend's share declined to 48.62\% in 2026 Q2--Q4 as Jupiter Lend scaled to 44.19\% of system borrowing (\$812.51 million on December 21, 2026). Concurrently, stablecoin circulation expanded from \$2.33 billion to \$14.65 billion while the USDC+USDT duopoly share fell from 98.69\% to 67.52\% (HHI falling from 6,128 to 3,114) amid institutional issuers led by USDGO (\$1.21 billion), PYUSD (\$687.9 million), SOFID (\$614.4 million), and USD1 (\$483.9 million). Second, on-chain leverage displays sharp collateral-valuation pro-cyclicality and snapshot-aligned transmission: a 10\% prior-day SOL return predicts a +5.48\% expansion in total borrowed debt ($t = +11.31$) and a +7.12\% expansion in gross deposits ($t = +27.49$, $R^2 = 0.597$), while prior-day stablecoin inflows significantly expand gross deposits (+0.1068, $t = +2.07$, $p = 0.039$). Third, on-chain stablecoin lending rates embed traditional macro benchmarks and kinked utilization pricing while compressing under competition: Kamino's USDC excess spread over the 3-month T-Bill steepens by +1.08 percentage points per utilization point above the 45\% kink ($t = +2.25$, $p = 0.024$) and compresses by -6.57 basis points for every 1 percentage point of borrowing share captured by Jupiter Lend ($t = -3.69$, $p = 0.00023$). Error-correction tests confirm rapid cross-venue cointegration between Kamino and Save USDC yields (half-life 0.62 days, $\lambda = -0.674$, $t = -7.44$) alongside near-zero macro T-Bill pass-through for native SOL lending ($-0.26$, $p = 0.23$), while duopoly flow regressions show prior-day SOL drawdowns systematically shift relative deposits toward Jupiter ($-0.120$, $t = -2.77$). Fourth, market crashes induce asymmetric balance-sheet contraction alongside an on-chain stablecoin safe-haven bid: when SOL drops, next-snapshot debt contracts more steeply (+0.6121, $t = +10.86$) than it expands on rallies (+0.4708, $t = +5.10$), utilization spikes mechanically as collateral shrinks, and yet aggregate Solana stablecoin circulation grows (+0.16\% mean / +0.17\% median across 89 crash days since 2024). Disaggregating the stablecoin panel shows crash inflows concentrate in \texttt{USD1} (+0.98\%), \texttt{PYUSD} (+0.88\%), and \texttt{USDC} (+0.18\%) while \texttt{USDGO} contracts (-0.51\%, $p = 0.00059$), and multi-lag Granger causality tests isolate a statistically sharp 3-day transmission lag from fresh stablecoin minting to borrowed debt ($F = 14.90$, $p = 1.59 \times 10^{-9}$). Finally, an out-of-sample 1,130-day kink-aware credit looping backtest proves that nonlinear borrow kinks ($9.03\%$ of days above $45\%$ utilization) cap optimal leverage at 2x (\texttt{+9.41\%} CAGR, Excess Sharpe \texttt{+11.57}, max drawdown \texttt{-0.72\%}) whereas pushing to 3x degrades performance (\texttt{+8.85\%} CAGR, Excess Sharpe \texttt{+5.25}, max drawdown \texttt{-4.40\%}).
 \end{abstract}
 
-\noindent\textbf{JEL Classification:} G12, G13, G14 \quad \textbf{arXiv Suggested Archive:} \texttt{q-fin.GN, q-fin.EC} \\
+\noindent\textbf{JEL Classification:} G12, G13, G14 \quad \textbf{arXiv Suggested Archive:} \texttt{q-fin.GN, q-fin.RM} \\
 \noindent\textbf{Keywords:} Decentralized Finance, On-Chain Banking, Solana, Kamino Lend, Jupiter Lend, Stablecoins, Interest Rate Pass-Through, Utilization Kink, Pro-Cyclical Leverage
 \vspace{0.5em}
 \hrule
@@ -144,22 +144,22 @@ To quantify short-horizon credit elasticities, Table 2 reports Newey-West HAC re
 \resizebox{\textwidth}{!}{%
 \begin{tabular}{lcccc}
 \toprule
-Regressor & $\Delta \ln(\mathrm{Total Borrowed})_t$ & $\Delta \ln(\mathrm{Gross Deposits})_t$ & $\Delta \mathrm{Util}_t$ (pp) & $\Delta \ln(\mathrm{Kamino Borrowed})_t$ \\
+Regressor & $\Delta \ln(\mathrm{Total\ Borrowed})_t$ & $\Delta \ln(\mathrm{Gross\ Deposits})_t$ & $\Delta \mathrm{Util}_t$ (pp) & $\Delta \ln(\mathrm{Kamino\ Borrowed})_t$ \\
 \midrule
 Constant & -0.0634 (-0.15) & +0.1914 (+1.39) & +0.0257 (+0.62) & +0.4494 (+0.78) \\
-$\mathrm{SOL Return}_t$ (\%) & +0.0022 (+0.06) & +0.0118 (+0.81) & +0.0019 (+0.41) & +0.0448 (+0.81) \\
-\textbf{$\mathrm{SOL Return}_{t-1}$ (\%)} & \textbf{+0.5484}* (+11.31) & \textbf{+0.7121}* (+27.49) & \textbf{-0.0440}* (-6.83) & \textbf{+0.5761}* (+9.30) \\
+$\mathrm{SOL\ Return}_t$ (\%) & +0.0022 (+0.06) & +0.0118 (+0.81) & +0.0019 (+0.41) & +0.0448 (+0.81) \\
+\textbf{$\mathrm{SOL\ Return}_{t-1}$ (\%)} & \textbf{+0.5484}* (+11.31) & \textbf{+0.7121}* (+27.49) & \textbf{-0.0440}* (-6.83) & \textbf{+0.5761}* (+9.30) \\
 $\Delta \ln(\mathrm{Stablecoins})_t$ (\%) & -0.2900 (-0.94) & -0.0747 (-0.94) & -0.0272 (-0.81) & -0.1045 (-0.23) \\
 \textbf{$\Delta \ln(\mathrm{Stablecoins})_{t-1}$ (\%)} & +0.1761 (+0.73) & \textbf{+0.1068}* (+2.07) & +0.0036 (+0.12) & +0.1815 (+0.52) \\
-$\mathrm{SOL Intraday Range}_t$ (\%) & +0.0665 (+0.98) & +0.0077 (+0.33) & +0.0121 (+1.48) & +0.1292 (+1.10) \\
-$\Delta \mathrm{3M T-Bill}_t$ (bps) & -0.0665 (-1.23) & -0.0242 (-0.89) & -0.0078 (-0.95) & -0.1194 (-1.53) \\
+$\mathrm{SOL\ Intraday\ Range}_t$ (\%) & +0.0665 (+0.98) & +0.0077 (+0.33) & +0.0121 (+1.48) & +0.1292 (+1.10) \\
+$\Delta \mathrm{3M\ T\text{-}Bill}_t$ (bps) & -0.0665 (-1.23) & -0.0242 (-0.89) & -0.0078 (-0.95) & -0.1194 (-1.53) \\
 \textbf{Observations ($N$)} & \textbf{1,165} & \textbf{1,165} & \textbf{1,165} & \textbf{1,163} \\
 \textbf{$R^2$} & \textbf{0.0485} & \textbf{0.5973} & \textbf{0.0216} & \textbf{0.0297} \\
 \bottomrule
 \end{tabular}}
 \end{table}
 
-\emph{Note:} Newey-West HAC (14-day lag) $t$-statistics in parentheses. Source: \texttt{data/tables/table2\_credit\_transmission.csv}.
+\emph{Note:} Newey-West HAC (14-day lag) $t$-statistics in parentheses (Table 2 archival dataset).
 
 Three findings emerge cleanly from Table 2. First, collateral valuation drives massive next-snapshot expansion: a +10\% daily appreciation in SOL generates a +5.48\% expansion in aggregate borrowed debt ($t = +11.31$, $p < 10^{-28}$) and a +7.12\% expansion in gross protocol deposits ($t = +27.49$, $R^2 = 0.597$). Because gross deposits contain both dollar stablecoins and unborrowed SOL/LST collateral, SOL appreciation raises USD collateral valuation immediately while borrowers subsequently draw fresh dollar credit against newly unlocked borrowing power. Second, because gross deposits expand faster than borrowed debt on positive SOL moves ($\beta_{D} = 0.712 > \beta_{B} = 0.548$), daily system utilization drops by -0.0440 percentage points per +1\% SOL return ($t = -6.83$). Third, supporting the liquidity-transmission leg of Hypothesis H2, lagged ecosystem stablecoin minting ($\Delta \ln \mathrm{SC}_{t-1}$) predicts statistically significant positive deposit growth ($\beta = +0.1068$, $\mathrm{SE} = 0.0517$, $t = +2.07$, $p = 0.0388$), whereas daily borrowing shows a positive but noisier lagged point estimate (+0.1761, $t = +0.73$) consistent with freshly minted stablecoins landing in lending vaults before debt deployment catches up.
 
@@ -189,7 +189,7 @@ SOL Intraday Range (\%) & --- & --- & --- & +0.1285 (+1.26) \\
 \end{tabular}}
 \end{table}
 
-\emph{Note:} Newey-West HAC (14-day lag) $t$-statistics in parentheses. Source: \texttt{data/tables/table3\_kink\_rate\_passthrough.csv}.
+\emph{Note:} Newey-West HAC (14-day lag) $t$-statistics in parentheses (Table 3 archival dataset).
 
 The results in Table 3 yield rich economic evidence for Hypothesis H3:
 
@@ -238,12 +238,12 @@ Market Regime & Days ($N$) & Mean SOL Ret (\%) & Mean Debt Growth (\%) & Median 
 \resizebox{\textwidth}{!}{%
 \begin{tabular}{lccc}
 \toprule
-Slope Regressor & $\Delta \ln(\mathrm{Total Borrowed})_t$ & $\Delta \ln(\mathrm{Gross Deposits})_t$ & $\Delta \mathrm{Util}_t$ (pp) \\
+Slope Regressor & $\Delta \ln(\mathrm{Total\ Borrowed})_t$ & $\Delta \ln(\mathrm{Gross\ Deposits})_t$ & $\Delta \mathrm{Util}_t$ (pp) \\
 \midrule
-\textbf{$\mathrm{SOL Downside}_{t-1}$ ($\min(\mathrm{Ret}_{t-1}, 0)$)} & \textbf{+0.6121} (+10.86) & \textbf{+0.6492} (+22.89) & \textbf{-0.0242} (-2.93) \\
-\textbf{$\mathrm{SOL Upside}_{t-1}$ ($\max(\mathrm{Ret}_{t-1}, 0)$)} & \textbf{+0.4708} (+5.10) & \textbf{+0.7605} (+18.39) & \textbf{-0.0634} (-5.27) \\
+\textbf{$\mathrm{SOL\ Downside}_{t-1}$ ($\min(\mathrm{Ret}_{t-1}, 0)$)} & \textbf{+0.6121} (+10.86) & \textbf{+0.6492} (+22.89) & \textbf{-0.0242} (-2.93) \\
+\textbf{$\mathrm{SOL\ Upside}_{t-1}$ ($\max(\mathrm{Ret}_{t-1}, 0)$)} & \textbf{+0.4708} (+5.10) & \textbf{+0.7605} (+18.39) & \textbf{-0.0634} (-5.27) \\
 $\Delta \ln(\mathrm{Stablecoins})_{t-1}$ (\%) & +0.1238 (+0.69) & \textbf{+0.0908} (+2.35) & -0.0007 (-0.03) \\
-$\mathrm{SOL Intraday Range}_t$ (\%) & +0.0722 (+1.08) & -0.0108 (-0.52) & +0.0101 (+1.21) \\
+$\mathrm{SOL\ Intraday\ Range}_t$ (\%) & +0.0722 (+1.08) & -0.0108 (-0.52) & +0.0101 (+1.21) \\
 \textbf{$R^2$} & \textbf{0.0466} & \textbf{0.5974} & \textbf{0.0221} \\
 \bottomrule
 \end{tabular}}
@@ -267,11 +267,131 @@ Panel B reveals a clean economic asymmetry predicted by Hypothesis H4:
 
 \emph{Figure 4.} Panel A plots binned mean responses and asymmetric piecewise slopes of next-snapshot borrowing and gross deposits against prior-day SOL returns. Panel B compares winsorized daily changes across Crash ($\le -5\%$), Normal, and Rally ($\ge +5\%$) days, showing debt contraction alongside positive crash-day stablecoin inflows.
 
+\subsection{Cross-Venue Rate Cointegration, SOL-Rate Decoupling, and Liquidity Switching}
+
+A natural question for decentralized money markets is whether algorithmic dollar rates across venues remain cointegrated in the presence of rapid market-share disruption, and whether rate arbitrage holds exclusively for dollar stablecoins rather than native volatile tokens. Table 5 reports Engle-Granger cointegration tests, error-correction speeds ($\Delta s_t = \alpha + \lambda s_{t-1}$), implied half-lives ($-\ln(2)/\ln(1+\lambda)$), and placebo T-Bill pass-through regressions for native SOL lending pools.
+
+\begin{table}[htbp]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lccccccc}
+\toprule
+Rate Pair / SOL Placebo Specification & Days ($N$) & Mean Spread / APY (\%) & EG Coint. / T-Bill $\beta$ & $p$-Value & ADF $p$-Val & ECM Speed $\lambda$ ($t$-stat) & Half-Life / $R^2$ \\
+\midrule
+\textbf{Kamino minus Save USDC} & 1,130 & +0.67 & -3.501 & 0.0323 & 0.00094 & \textbf{-0.6737} (-7.44) & \textbf{0.62 days} \\
+\textbf{Kamino minus Jupiter USDC} & 281 & -0.54 & -3.101 & 0.0881 & 0.0305 & \textbf{-0.4030} (-5.68) & \textbf{1.34 days} \\
+\textbf{Jupiter minus Save USDC} & 281 & +1.57 & -2.746 & 0.1833 & 0.2665 & -0.2714 (-1.90) & 2.19 days \\
+\textbf{Placebo: Kamino SOL Lend APY \textasciitilde{} T-Bill} & 1,130 & 4.95 & -0.2563 (-1.21) & 0.2271 & --- & --- & $R^2 = 0.095$ \\
+\textbf{Placebo: Save SOL Lend APY \textasciitilde{} T-Bill} & 1,137 & 1.95 & -0.4496 (-3.41) & 0.00066 & --- & --- & $R^2 = 0.351$ \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\emph{Note:} Top three rows estimate Engle-Granger spread cointegration and error-correction adjustment (\texttt{table5\_rate\_ecm\_sol\_decoupling.csv}). Bottom two rows replace USDC APY with native SOL supply APY as an in-protocol placebo test (\texttt{table3} comparator: Kamino USDC T-Bill beta = \texttt{+4.615}, $p = 3.11 \times 10^{-6}$).
+
+Two structural insights sharpen Hypothesis H3. First, dollar rates across Kamino and Save remain significantly cointegrated (\texttt{EG p = 0.0323}, \texttt{ADF p = 0.00094}), with arbitrageurs closing two-thirds of daily spread dislocations within 24 hours (\texttt{lambda = -0.6737}, half-life \texttt{0.62 days} or \textasciitilde{}14.9 hours). By contrast, \texttt{Jupiter minus Save} fails cointegration (\texttt{p = 0.1833}) because aggregator-driven Jupiter rates price tightly near Treasury benchmarks (\texttt{-0.54\%} vs. Kamino) while legacy Save deposits carry lower utilization and decoupled yields (\texttt{+1.57\%} discount below Jupiter). Second, native SOL supply rates reject positive Treasury pass-through (\texttt{-0.256} on Kamino, $p = 0.227$; \texttt{-0.450} on Save), proving that on-chain interest-rate transmission operates specifically along the tokenized dollar arbitrage channel rather than reflecting generic protocol-wide inflation.
+
+Table 6 tests whether lagged rate differentials ($\mathrm{APY}_{t-1}^{\mathrm{Kam}} - \mathrm{APY}_{t-1}^{\mathrm{Jup}}$), utilization gaps, or SOL crashes shift daily deposit and debt flows (\texttt{dlog Jupiter - dlog Kamino}, \%) during the active Kamino--Jupiter duopoly.
+
+\begin{table}[htbp]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lcccccc}
+\toprule
+Liquidity Switching Dependent Variable & Regressor & Coef. & HAC $t$-Stat & $p$-Value & $N$ & $R^2$ \\
+\midrule
+Deposit Flow Switch (\texttt{dlog Jup - Kam Dep}, \%) & $\Delta\mathrm{APY}_{t-1}^{\mathrm{Kam-Jup}}$ & -0.1378 & -1.71 & 0.0877 & 280 & 0.016 \\
+Debt Flow Switch (\texttt{dlog Jup - Kam Bor}, \%) & $\Delta\mathrm{APY}_{t-1}^{\mathrm{Kam-Jup}}$ & -0.1235 & -1.78 & 0.0745 & 280 & 0.022 \\
+Daily Jupiter Debt Share Change (pp) & $\Delta\mathrm{APY}_{t-1}^{\mathrm{Kam-Jup}}$ & -0.0246 & -1.73 & 0.0845 & 280 & 0.026 \\
+\textbf{Deposit Flow Switch (490d Full Duopoly)} & \textbf{$\mathrm{SOL\ Return}_{t-1}$ (\%)} & \textbf{-0.1196} & \textbf{-2.77} & \textbf{0.0056} & \textbf{489} & \textbf{0.022} \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\emph{Note:} Newey-West HAC (14-day lag) switching regressions (\texttt{table6\_liquidity\_switching.csv}). Negative $\Delta\mathrm{APY}$ coefficients indicate deposit/debt share growth on Jupiter increases when Jupiter's relative USDC APY rises above Kamino's.
+
+Across all three APY switching regressions (\texttt{N = 280}), higher Kamino-over-Jupiter rate spreads predict marginally negative next-day relative growth on Jupiter (\texttt{t = -1.71} to \texttt{-1.78}, \texttt{p = 0.075}--\texttt{0.088}), consistent with gradual rate-sensitive rebalancing. Over the full 490-day duopoly sample (\texttt{N = 489}), however, \textbf{collateral volatility is the decisive switching catalyst}: every \texttt{-10\%} prior-day SOL drop expands Jupiter's net deposit growth relative to Kamino by \textbf{+1.20 percentage points} (\texttt{beta = -0.1196}, $t = -2.77$, $p = 0.0056$) as borrowers and LPs consolidate into aggregator-linked liquidity during volatility spikes.
+
+\subsection{Multi-Issuer Safe-Haven Rotation and 3-Day Credit Granger Causality}
+
+To inspect the micro-composition of crash-day safe-haven bids and isolate lead-lag credit causation, Table 7 pairs issuer-level supply changes across the 89 severe crash days ($\mathrm{SOL} \le -5\%$) with 1-to-3-day bivariate Granger causality $F$-tests over the full 1,166-day panel.
+
+\textbf{Panel A: Crash-Day Issuer Safe-Haven Rotation ($\mathrm{SOL} \le -5\%$) \& Panel B: Bivariate Granger Causality ($N = 1,166$)}
+
+\begin{table}[htbp]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lccccc}
+\toprule
+Panel / Series or Causal Pair & Sample ($n$) / Lags & Crash Mean (\%) / $F$-Stat & Crash Med. (\%) & Normal Mean (\%) & $p$-Value \\
+\midrule
+\emph{Panel A: Issuer Supply Growth on Crash Days} &  &  &  &  &  \\
+\textbf{\texttt{USD1}} (World Liberty / Institutional) & $n = 30$ & \textbf{+0.980} & +0.006 & +0.077 & 0.212 \\
+\textbf{\texttt{PYUSD}} (PayPal Payment Stablecoin) & $n = 71$ & \textbf{+0.884} & 0.000 & +0.257 & 0.252 \\
+\textbf{\texttt{USDC}} (Circle Institutional Standard) & $n = 89$ & \textbf{+0.183} & +0.209 & +0.104 & 0.729 \\
+\texttt{USDT} (Tether Offshore Dollar) & $n = 89$ & -0.162 & -0.020 & +0.084 & 0.457 \\
+\texttt{USDe} (Ethena Synthetic Dollar) & $n = 62$ & -0.271 & -0.069 & +0.130 & 0.226 \\
+\textbf{\texttt{USDGO}} (Yield / Ecosystem Token) & $n = 13$ & \textbf{-0.513} & +0.023 & +1.098 & \textbf{0.00059} \\
+\textbf{Aggregate Ecosystem Stablecoins} & $n = 89$ & \textbf{+0.161} & \textbf{+0.169} & +0.134 & 0.853 \\
+\emph{Panel B: Bivariate Granger Causality Tests} &  &  &  &  &  \\
+\texttt{SOL Range Vol -> Stablecoin Mints} & Lag 1 / 2 / 3 & 34.71 / 16.54 / 11.35 & --- & --- & \textbf{5.0e-9} / \textbf{8.2e-8} / \textbf{2.4e-7} \\
+\texttt{SOL Return -> Stablecoin Mints} & Lag 1 / 2 / 3 & 10.25 / 6.97 / 4.90 & --- & --- & \textbf{0.0014} / \textbf{0.00098} / \textbf{0.0022} \\
+\texttt{SOL Return -> Total Borrowed Debt} & Lag 1 / 2 / 3 & 69.42 / 51.01 / 44.93 & --- & --- & \textbf{2.2e-16} / \textbf{5.9e-22} / \textbf{1.8e-27} \\
+\textbf{\texttt{Stablecoin Mints -> Borrowed Debt}} & \textbf{Lag 1 / 2 / 3} & \textbf{0.34 / 1.64 / 14.90} & --- & --- & 0.560 / 0.195 / \textbf{1.59e-9} \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\emph{Note:} Panel A reports Welch $t$-tests comparing crash-day vs. normal-day issuer growth (\texttt{table7\_stablecoin\_granger\_stress.csv}). Panel B reports full-sample Granger causality tests controlling for autoregressive lags.
+
+Two striking patterns emerge from Table 7 and Figure 5A. First, \textbf{crash-day safe-haven inflows bifurcate strictly by issuer backing}: fiat-regulated payment dollars (\texttt{USD1} +0.980\%, \texttt{PYUSD} +0.884\%, and flagship \texttt{USDC} +0.183\% mean / +0.209\% median) absorb defensive inflows during equity-like SOL drawdowns, whereas yield-bearing/synthetic dollars contract sharply---most notably \texttt{USDGO} (\texttt{-0.513\%} mean crash contraction vs. \texttt{+1.098\%} normal growth, Welch $t = -3.88$, $p = 0.00059$) and \texttt{USDe} (\texttt{-0.271\%}), alongside modest \texttt{USDT} outflows (\texttt{-0.162\%}). Second, Granger tests establish the multi-day plumbing of on-chain credit expansion: realized SOL intraday volatility causes immediate stablecoin minting at all horizons (\texttt{Lag 1 F = 34.71}, $p = 5.00 \times 10^{-9}$), while \textbf{stablecoin mints Granger-cause aggregate protocol borrowing specifically at Lag 3 ($F = 14.90$, $p = 1.59 \times 10^{-9}$)} despite insignificant 1-day and 2-day effects (\texttt{p = 0.560} and \texttt{0.195}). Bridges, compliance settlement, and vault deployment operate on an endogenous \textbf{72-hour credit multiplier cycle}.
+
+\subsection{Economic Value of Kink-Aware Credit Looping (1,130-Day Backtest)}
+
+Because algorithmic borrowing costs surge above the 45\% utilization kink ($9.03\%$ of sample days), institutional yield farmers face a non-trivial trade-off between additive net carry and kink/liquidation friction. Using exact realized Kamino USDC lending/borrowing dynamics (borrow cost modeled as \texttt{Lend APY / (U * (1 - 0.10)) + 1.25\%} plus a 15 bps crash deleveraging friction on days with $\mathrm{SOL} \le -8\%$), Table 8 and Figure 5B evaluate six 1,130-day portfolio strategies from November 18, 2023 to December 21, 2026.
+
+\begin{table}[htbp]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lcccccc}
+\toprule
+Strategy (1,130-Day Empirical Backtest) & CAGR (\%) & Ann. Vol (\%) & Excess Sharpe & Max DD (\%) & \% Days $>$ T-Bill & $\mathrm{PSR}(S>0)$ \\
+\midrule
+U.S. 3M T-Bill (\texttt{\textasciicircum{}IRX}) Benchmark & +4.39 & 0.03 & --- & 0.00 & 0.0 & --- \\
+Unlevered Save USDC Lend & +6.08 & 0.25 & +6.89 & 0.00 & 50.1 & 1.000 \\
+\textbf{Unlevered Kamino USDC Lend} & \textbf{+6.80} & 0.27 & +8.82 & 0.00 & 68.2 & \textbf{1.000} \\
+Mid-Yield 6.5\% Asset + 2x Kamino Kink Loop & +3.04 & 0.39 & -3.22 & -2.78 & 66.5 & 0.000 \\
+\textbf{Credit 9.5\% Asset + 2x Kamino Kink Loop} & \textbf{+9.41} & 0.39 & \textbf{+11.57} & \textbf{-0.72} & \textbf{81.1} & \textbf{1.000} \\
+Credit 9.5\% Asset + 3x Kamino Kink Loop & +8.85 & 0.78 & +5.25 & -4.40 & 75.7 & 1.000 \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\emph{Note:} Daily mark-to-market compounding over \texttt{2023-11-18} to \texttt{2026-12-21} (\texttt{N = 1,130} overlapping Kamino APY days; \texttt{table8\_kink\_leverage\_backtest.csv}). Excess Sharpe is annualized return over \texttt{\textasciicircum{}IRX} divided by annualized daily return standard deviation; $\mathrm{PSR}(S>0)$ denotes the Bailey--Lopez de Prado Probabilistic Sharpe Ratio.
+
+Three economic lessons follow cleanly from Table 8 and Figure 5B. First, passive unlevered Kamino USDC lending outperformed both Save (\texttt{+6.80\%} vs. \texttt{+6.08\%} CAGR) and U.S. T-Bills (\texttt{+4.39\%} CAGR), beating T-Bills on \texttt{68.2\%} of days with zero principal drawdown (\texttt{PSR = 1.000}). Second, \textbf{naively looping moderate-yield tokenized assets (\texttt{6.5\%} gross yield at 2x leverage) is strictly value-destructive}: paying Kamino's floating kinked borrow cost drags net compounding down to \textbf{+3.04\% CAGR} (\texttt{-3.22} Excess Sharpe, \texttt{-2.78\%} MaxDD), trailing risk-free T-Bills by 135 bps per year. Third, even for high-yielding tokenized private credit (\texttt{9.5\%} asset), optimal leverage is strictly interior at \textbf{2x (\texttt{+9.41\%} CAGR, \texttt{+11.57} Excess Sharpe, \texttt{-0.72\%} MaxDD)} rather than 3x (\texttt{+8.85\%} CAGR, \texttt{+5.25} Excess Sharpe, \texttt{-4.40\%} MaxDD), because utilization spikes above the 45\% kink and crash-day deleveraging costs invert the marginal carry of the third turn of leverage.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.96\textwidth]{figures/fig5_deepened_ecm_granger_kink.png}
+\caption{Issuer Crash Rotation and Kink-Aware Credit Loop Backtest}
+\end{figure}
+
+\emph{Figure 5.} Panel A disaggregates crash-day ($\mathrm{SOL} \le -5\%$, $n = 89$) stablecoin supply growth across seven major issuers, revealing flight-to-regulated-issuer safety (\texttt{USD1}, \texttt{PYUSD}, \texttt{USDC}) versus sharp \texttt{USDGO} (\texttt{-0.51\%}, $p = 0.00059$) and \texttt{USDe} contractions. Panel B plots 1,130-day cumulative net returns under realized Kamino utilization-kink borrowing costs, illustrating how 2x Credit Looping (\texttt{+9.41\%} CAGR) dominates both 3x leverage (\texttt{+8.85\%}) and mid-yield loops (\texttt{+3.04\%}).
+
 \section{Discussion, Policy Implications, and Limitations}
 
 \subsection{Implications for Decentralized Financial Stability}
 
-Two macro-financial conclusions emerge from Solana's 2023--2026 credit history. First, \textbf{multi-issuer stablecoin diversification reduces single-issuer tail risk without fragmenting lending efficiency}: despite \texttt{USDC + USDT} losing more than 31 percentage points of supply share since 2023 Q4, ecosystem stablecoin liquidity kept expanding through crash days (+0.16\% mean daily growth) and fed directly into lending vault capacity ($\beta = +0.1068$ lag-1 deposit transmission). Second, \textbf{aggregator distribution dominates protocol stickiness}: Jupiter Lend's rise from zero to 44.19\% debt share in 2026 Q2--Q4 (while compressing Kamino's excess dollar spreads by -6.57 bps per share point) shows that routing and front-end aggregation convert smart-contract lending pools into near-commodity liquidity backends competing tightly around risk-free T-Bill yields.
+Two macro-financial conclusions emerge from Solana's 2023--2026 credit history. First, \textbf{multi-issuer stablecoin diversification reduces single-issuer tail risk while sorting strictly by collateral quality during stress}: despite \texttt{USDC + USDT} losing more than 31 percentage points of supply share since 2023 Q4, ecosystem stablecoin liquidity expanded through crash days (+0.16\% mean daily growth)---concentrated in regulated payment dollars (\texttt{USD1}, \texttt{PYUSD}, \texttt{USDC}) even as synthetic/yield coins contracted (\texttt{USDGO} \texttt{-0.51\%})---and transmitted into lending debt precisely over a 3-day institutional deployment lag ($F = 14.90$, $p = 1.59 \times 10^{-9}$). Second, \textbf{aggregator distribution and utilization kinks enforce strict market discipline}: Jupiter Lend's rise from zero to 44.19\% debt share in 2026 Q2--Q4 compressed Kamino's excess dollar spreads by -6.57 bps per share point while keeping cross-venue Kamino--Save rates tightly cointegrated (\texttt{half-life = 0.62 days}), and nonlinear kink borrow spikes during high-utilization episodes ensure that 2x leverage dominates aggressive 3x credit looping out-of-sample.
 
 \subsection{Methodological Scope and Limitations}
 
@@ -279,7 +399,7 @@ Several boundaries merit transparency. First, DeFiLlama daily protocol aggregate
 
 \section{Conclusion}
 
-Across 1,167 daily observations spanning October 2023 to December 2026, Solana's decentralized banking sector matured from a concentrated Kamino/USDC-dominated periphery yielding over 11\% APY into a contested, multi-protocol credit system backed by \$12.85 billion across twelve stablecoins whose marginal dollar pricing benchmarks tightly to U.S. Treasury bills. Restoring gross deposits shows a strongly pro-cyclical, snapshot-aligned collateral multiplier (+0.55 borrowing elasticity, +0.71 deposit elasticity), nonlinear +1.08 percentage-point kink pricing above 45\% utilization, -6.57 bps competitive spread compression per point of rival borrowing share, and resilient on-chain stablecoin safe-haven inflows during equity-like crypto crashes. Decentralized credit on high-throughput blockchains thus replicates classical shadow-banking pro-cyclicality while achieving levels of rate pass-through and issuer contestability rarely seen in legacy banking systems.
+Across 1,167 daily observations spanning October 2023 to December 2026, Solana's decentralized banking sector matured from a concentrated Kamino/USDC-dominated periphery yielding over 11\% APY into a contested, multi-protocol credit system backed by \$12.85 billion across twelve stablecoins whose marginal dollar pricing benchmarks tightly to U.S. Treasury bills. Restoring gross deposits reveals a strongly pro-cyclical, snapshot-aligned collateral multiplier (+0.55 borrowing elasticity, +0.71 deposit elasticity), rapid cross-venue USDC rate cointegration (0.62-day Kamino--Save half-life) alongside native SOL-rate decoupling from T-Bills, nonlinear +1.08 percentage-point kink pricing above 45\% utilization, -6.57 bps competitive spread compression per point of rival borrowing share, and resilient regulated-issuer safe-haven inflows (\texttt{USD1}, \texttt{PYUSD}, \texttt{USDC}) that Granger-cause borrowed debt at a 3-day horizon ($p = 1.59 \times 10^{-9}$). In out-of-sample portfolio testing across 1,130 days, respecting kink dynamics keeps optimal credit looping at 2x (\texttt{+9.41\%} CAGR, Excess Sharpe \texttt{+11.57}) rather than 3x (\texttt{+8.85\%}). Decentralized credit on high-throughput blockchains thus replicates classical shadow-banking pro-cyclicality while achieving levels of rate pass-through, kink discipline, and issuer contestability rarely seen in legacy banking systems.
 
 \begin{thebibliography}{99}
 

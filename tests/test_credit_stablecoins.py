@@ -40,11 +40,32 @@ def test_econometric_outputs():
 
 def test_re_run_econometrics():
     subprocess.run([sys.executable, str(ROOT / "scripts" / "04_econometrics.py")], check=True)
+    subprocess.run([sys.executable, str(ROOT / "scripts" / "07_deepen_journal_analysis.py")], check=True)
     for tab in [
         "table1_credit_regimes.csv",
         "table2_credit_transmission.csv",
         "table3_kink_rate_passthrough.csv",
         "table4_crash_cells.csv",
         "table4_crash_asymmetry.csv",
+        "table5_rate_ecm_sol_decoupling.csv",
+        "table6_liquidity_switching.csv",
+        "table7_stablecoin_granger_stress.csv",
+        "table8_kink_leverage_backtest.csv",
     ]:
         assert (ROOT / "data" / "tables" / tab).exists(), f"Missing table {tab}"
+
+    import pandas as pd
+
+    t5 = pd.read_csv(ROOT / "data" / "tables" / "table5_rate_ecm_sol_decoupling.csv")
+    ks = t5.loc[t5["spec"].str.contains("Kamino minus Save", na=False)].iloc[0]
+    assert ks["half_life_days"] < 1.0
+
+    t7 = pd.read_csv(ROOT / "data" / "tables" / "table7_stablecoin_granger_stress.csv")
+    g3 = t7.loc[t7["section"].str.contains("Granger", na=False) & t7["series"].str.contains("Stablecoin Mints -> Borrowed", na=False)]
+    assert (g3["p_val"] < 1e-6).any()
+
+    t8 = pd.read_csv(ROOT / "data" / "tables" / "table8_kink_leverage_backtest.csv")
+    c2 = float(t8.loc[t8["strategy"].str.contains("Credit 9.5%", na=False) & t8["strategy"].str.contains("2x", na=False), "cagr_pct"].iloc[0])
+    c3 = float(t8.loc[t8["strategy"].str.contains("Credit 9.5%", na=False) & t8["strategy"].str.contains("3x", na=False), "cagr_pct"].iloc[0])
+    assert c2 > c3
+    assert (ROOT / "figures" / "fig5_deepened_ecm_granger_kink.png").exists()

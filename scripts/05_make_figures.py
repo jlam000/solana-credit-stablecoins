@@ -271,6 +271,58 @@ def make_fig4(df: pd.DataFrame) -> None:
     plt.close(fig)
 
 
+def make_fig5(df: pd.DataFrame):
+    t7 = pd.read_csv(TAB_DIR / "table7_stablecoin_granger_stress.csv")
+    cr = t7[(t7["section"] == "Crash_Issuer_Decomposition") & (t7["series"] != "total_usd")].copy()
+    cr = cr.sort_values("crash_mean_pct", ascending=True)
+
+    curves = pd.read_csv(DATA_DIR / "credit_loop_curves.csv")
+    curves["date"] = pd.to_datetime(curves["date"])
+
+    fig, axes = plt.subplots(1, 2, figsize=(12.2, 4.7))
+
+    # Panel A: Crash-day stablecoin issuer mint/burn rotation
+    ax = axes[0]
+    colors = ["#0d9488" if v >= 0 else "#dc2626" for v in cr["crash_mean_pct"]]
+    y_pos = np.arange(len(cr))
+    ax.barh(y_pos, cr["crash_mean_pct"], color=colors, alpha=0.88, height=0.62)
+    ax.axvline(0.0, color="#334155", linewidth=1.0)
+    ax.set_yticks(y_pos)
+    ax.set_yticklabels([f"{row['series']} (n={int(row['n_crash'])})" for _, row in cr.iterrows()], fontsize=8.8)
+    for i, (_, row) in enumerate(cr.iterrows()):
+        v = float(row["crash_mean_pct"])
+        star = "***" if pd.notna(row["p_val"]) and float(row["p_val"]) < 0.001 else ""
+        ha = "left" if v >= 0 else "right"
+        pad = 0.03 if v >= 0 else -0.03
+        ax.text(v + pad, i, f"{v:+.2f}%{star}", va="center", ha=ha, fontsize=8.3, color="#1e293b", fontweight="bold" if star else "normal")
+    ax.set_xlim(-0.82, 1.28)
+    ax.set_xlabel("Mean Daily Supply Growth on SOL <= -5% Days (%)")
+    ax.set_title("A. Crash-Day Safe-Haven Rotation by Issuer", fontweight="bold", loc="left")
+
+    # Panel B: 1,130-day Kink-Aware Credit Loop Equity Curves
+    ax = axes[1]
+    series_cfg = [
+        ("Credit 9.5% Asset + 2x Kamino Kink Loop", "Credit 9.5% + 2x Loop (9.41% CAGR)", "#0d9488", "-", 2.1),
+        ("Credit 9.5% Asset + 3x Kamino Kink Loop", "Credit 9.5% + 3x Loop (8.85% CAGR)", "#7c3aed", "--", 1.8),
+        ("Unlevered Kamino USDC Lend (1,130d)", "Unlevered Kamino USDC (6.80% CAGR)", "#1d4ed8", "-", 1.7),
+        ("U.S. 3M T-Bill (^IRX) Benchmark", "U.S. 3M T-Bill Benchmark (4.39% CAGR)", "#475569", ":", 1.5),
+        ("Mid-Yield 6.5% Asset + 2x Kamino Kink Loop", "Mid-Yield 6.5% + 2x Loop (3.04% CAGR)", "#dc2626", "-.", 1.5),
+    ]
+    for col, label, color, ls, lw in series_cfg:
+        if col in curves.columns:
+            ret_pct = (curves[col] - 1.0) * 100.0
+            ax.plot(curves["date"], ret_pct, label=label, color=color, linestyle=ls, linewidth=lw)
+    ax.xaxis.set_major_locator(mdates.MonthLocator(interval=6))
+    ax.xaxis.set_major_formatter(mdates.DateFormatter("%b '%y"))
+    ax.set_ylabel("Cumulative Net Return (%)")
+    ax.set_title("B. 1,130-Day Kink-Aware Credit Loop Backtest", fontweight="bold", loc="left")
+    ax.legend(loc="upper left", frameon=True, facecolor="white", edgecolor="#e2e8f0", fontsize=7.8)
+
+    fig.tight_layout()
+    fig.savefig(FIG_DIR / "fig5_deepened_ecm_granger_kink.png", dpi=300, bbox_inches="tight")
+    plt.close(fig)
+
+
 def main():
     FIG_DIR.mkdir(parents=True, exist_ok=True)
     df = pd.read_csv(DATA_DIR / "solana_credit_panel.csv")
@@ -278,7 +330,8 @@ def main():
     make_fig2(df)
     make_fig3(df)
     make_fig4(df)
-    print("Generated 4 figures in figures/ at 300 DPI.")
+    make_fig5(df)
+    print("Generated 5 figures in figures/ at 300 DPI.")
 
 
 if __name__ == "__main__":
